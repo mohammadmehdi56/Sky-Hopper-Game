@@ -1,0 +1,102 @@
+@font-face {
+    font-family: ownfont;
+    src: url("fonts/EpundaSlab-Italic-VariableFont_wght.ttf");
+}
+
+body {
+    font-family: ownfont;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.background {
+    height: 100vh;
+    width: 100vw;
+    background-image: url(images/bgimg.jpg);
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+.bird {
+    height: 100px;
+    width: 130px;
+    position: fixed;
+    top: 40vh;
+    left: 30vw;
+    z-index: 100;
+}
+
+.pipe_sprite {
+    position: fixed;
+    left: 100vw;
+    width: 6vw;
+    height: 60vh;
+    background: radial-gradient(lightgreen 50%, green);
+    border: 3px solid black;
+    z-index: 5;
+}
+
+.massage {
+    position: absolute;
+    z-index: 10;
+    color: black;
+    top: 50%;              
+    left: 50%;            
+    font-size: 4em;
+    transform: translate(-50%, -50%);
+    text-align: center;    
+}
+
+
+.massageStyle {
+    background-color: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.24);
+    border-radius: 10px;
+    text-align: center;
+}
+.score {
+    position: fixed;
+    z-index: 10;
+    height: 10vh;
+    font-size: 10vh;
+    font-weight: 100;
+    color: white;
+    -webkit-text-stroke-width: 2px;
+    -webkit-text-stroke-color: black;
+    top: 0;
+    left: 0;
+    margin: 10px;
+}
+
+.score_val {
+    color: gold;
+    font-weight: bold;
+}
+
+@media only screen and (max-width: 1080px) {
+    .massage {
+        font-size: 50px;
+        top: 50%;
+        white-space: nowrap;
+    }
+
+    .score {
+        font-size: 8vh;
+    }
+
+    .bird {
+        width: 120px;
+        height: 90px;
+    }
+
+    .pipe_sprite {
+        width: 14vw;
+    }
+}
